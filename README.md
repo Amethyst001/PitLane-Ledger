@@ -59,8 +59,8 @@ Real-time "Go/No-Go" metrics for race engineers.
 ### Quick Start
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-repo/pitlane-ledger.git
-cd pitlane-ledger
+git clone https://github.com/Amethyst001/PitLane-Ledger.git
+cd PitLane-Ledger
 
 # 2. Install dependencies
 npm install
